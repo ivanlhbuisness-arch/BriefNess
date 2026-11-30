@@ -62,10 +62,10 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--orange);outline-off
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;padding:22px 0 6px}
 .kpi{border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;background:var(--card)}
 .kpi>span{font-size:13px;color:var(--mut);display:block}
-.kpi b{display:block;font:700 clamp(22px,2.6vw,28px)/1.2 Sora,sans-serif;margin:4px 0 2px;white-space:nowrap;color:var(--blue)}
+.kpi b{display:block;font:700 clamp(22px,2.6vw,28px)/1.2 Sora,sans-serif;font-variant-numeric:tabular-nums;margin:4px 0 2px;white-space:nowrap;color:var(--blue)}
 .kpi em{font-style:normal;font-size:13px;font-weight:600}
 .up{color:light-dark(#0f7a4a,#5fe3a1)}.dn{color:light-dark(#c2261b,#ff8a80)}
-.odo{display:inline-block;height:1.2em;overflow:hidden;vertical-align:top}
+.odo{display:inline-block;height:1.2em;overflow:hidden;vertical-align:top;width:.62em;text-align:center}
 .odo>span{display:flex;flex-direction:column;transition:transform 1.4s cubic-bezier(.15,.85,.25,1)}
 .odo>span>span{height:1.2em;line-height:1.2em}
 
