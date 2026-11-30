@@ -1,0 +1,1070 @@
+{
+ "maj": "30 novembre 2026",
+ "contexte": [
+  {
+   "t": "1er tour",
+   "v": "dimanche 18 avril 2027"
+  },
+  {
+   "t": "2nd tour",
+   "v": "dimanche 2 mai 2027"
+  },
+  {
+   "t": "Inscription",
+   "v": "sur les listes électorales au plus tard le 12 mars 2027"
+  },
+  {
+   "t": "Liste officielle",
+   "v": "des candidats publiée le 26 mars 2027"
+  }
+ ],
+ "vote1": "Premier vote : vérifie ton inscription et ton bureau de vote sur service-public.fr. Si tu n'es pas inscrit, tu as jusqu'au 12 mars 2027. Une procuration peut être faite jusqu'à la veille du vote, mais mieux vaut s'y prendre à l'avance. (Sources : info.gouv.fr, service-public.fr, vie-publique.fr)",
+ "methode": "Pour chaque candidat : ses mesures par thème (les principales, souvent les « mesures phares » ; le programme complet est en lien), puis « Conséquences pour la France » : ce que le candidat en attend, le coût quand il est chiffré, les arguments de ses soutiens et ceux de ses critiques. Ces arguments sont rapportés, pas jugés. L'Institut Montaigne publiera un chiffrage indépendant des programmes au 1er trimestre 2027.",
+ "sondage": "OpinionWay, 26 novembre 2026 (via presidentielle-france.fr). Un sondage est une photo à un instant, pas une prédiction.",
+ "blocs": [
+  "Extrême gauche",
+  "Gauche",
+  "Centre",
+  "Droite",
+  "Extrême droite",
+  "Non classé"
+ ],
+ "blocNote": "Classement par bloc repris de presidentielle-france.fr.",
+ "themes": [
+  "Salaires & pouvoir d'achat",
+  "Économie & impôts",
+  "Dépenses publiques",
+  "Retraites",
+  "Travail & social",
+  "Logement",
+  "Immigration",
+  "Sécurité & justice",
+  "École & jeunesse",
+  "Écologie & énergie",
+  "Europe & défense",
+  "Institutions",
+  "Santé"
+ ],
+ "candidats": [
+  {
+   "nom": "Nathalie Arthaud",
+   "parti": "Lutte ouvrière",
+   "bloc": "Extrême gauche",
+   "statut": "Déclarée",
+   "sondage": "1 %",
+   "total": "31 mesures",
+   "doc": "Dépliant de campagne (novembre 2026)",
+   "note": "",
+   "source": "Votons 2027 / lutte-ouvriere.org",
+   "url": "https://votons-2027.fr/candidats/arthaud/programme",
+   "mesures": [
+    {
+     "th": "Salaires & pouvoir d'achat",
+     "m": "SMIC à 2 200 € ; salaires et pensions augmentés et indexés sur l'inflation."
+    },
+    {
+     "th": "Travail & social",
+     "m": "Interdire les licenciements et les suppressions d'emplois."
+    },
+    {
+     "th": "Travail & social",
+     "m": "Si l'IA réduit le travail nécessaire, baisser les horaires de tous sans perte de salaire."
+    },
+    {
+     "th": "Économie & impôts",
+     "m": "Saisir les profits des « profiteurs » pour financer hôpitaux, écoles, logements et services publics."
+    },
+    {
+     "th": "Économie & impôts",
+     "m": "Exproprier sans indemnité les actionnaires, en commençant par le pétrole et l'armement."
+    },
+    {
+     "th": "Institutions",
+     "m": "Collectiviser les grands moyens de production et les banques."
+    },
+    {
+     "th": "Santé",
+     "m": "Rouvrir maternités, cliniques et centres de santé de proximité fermés."
+    },
+    {
+     "th": "Santé",
+     "m": "Lever les brevets sur les vaccins ; interdire la publicité pour l'alcool ; autoriser l'aide à mourir avec garde-fous ; dépénaliser le cannabis."
+    },
+    {
+     "th": "Écologie & énergie",
+     "m": "Transports publics gratuits ; contrôle des habitants sur les rejets polluants ; planifier l'économie pour éviter le gaspillage."
+    },
+    {
+     "th": "Europe & défense",
+     "m": "Arrêter la course aux armements, réorienter les dépenses militaires vers la santé et les salaires ; retirer les troupes françaises d'Afrique."
+    },
+    {
+     "th": "Immigration",
+     "m": "Régulariser tous les sans-papiers, liberté de circulation et d'installation, droit de vote des travailleurs immigrés."
+    }
+   ],
+   "effets": {
+    "attend": [
+     "Hausse forte du pouvoir d'achat des salariés et retraités.",
+     "Fin du chômage lié aux licenciements.",
+     "Une économie gérée collectivement plutôt que par les actionnaires."
+    ],
+    "cout": "Pas de chiffrage publié.",
+    "pour": [
+     "Salaires et pensions protégés contre l'inflation.",
+     "Emplois et services publics de proximité préservés.",
+     "Gains de productivité liés à l'IA partagés avec les salariés."
+    ],
+    "contre": [
+     "La Constitution protège la propriété et exige une juste indemnité en cas d'expropriation : la mesure devrait d'abord changer ce cadre.",
+     "Interdire les licenciements peut mettre en difficulté des entreprises qui perdent de l'argent.",
+     "Un SMIC à 2 200 € serait une hausse très forte du coût du travail, surtout pour les petites entreprises."
+    ]
+   }
+  },
+  {
+   "nom": "Jean-Luc Mélenchon",
+   "parti": "La France insoumise",
+   "bloc": "Extrême gauche",
+   "statut": "Déclaré",
+   "sondage": "16 %",
+   "total": "1 069 mesures",
+   "doc": "L'Avenir en commun, 5e édition (6 novembre 2026)",
+   "note": "Le chiffrage complet est annoncé pour début 2027.",
+   "source": "Votons 2027 / L'Essentiel de l'Éco",
+   "url": "https://votons-2027.fr/candidats/melenchon/programme",
+   "mesures": [
+    {
+     "th": "Salaires & pouvoir d'achat",
+     "m": "SMIC à 1 700 € net immédiatement ; point d'indice des fonctionnaires et APL +10 % ; blocage des prix des produits de première nécessité."
+    },
+    {
+     "th": "Salaires & pouvoir d'achat",
+     "m": "Garantie d'autonomie : revenu porté au seuil de pauvreté (1 337 € pour une personne seule)."
+    },
+    {
+     "th": "Retraites",
+     "m": "Abroger la réforme de 2023 (retour à 62 ans), puis retraite à 60 ans à taux plein après 40 annuités."
+    },
+    {
+     "th": "Travail & social",
+     "m": "Rétablir les 35 heures réelles, heures sup majorées à 25 % puis 50 % ; 32 heures pour les métiers pénibles ou de nuit."
+    },
+    {
+     "th": "Économie & impôts",
+     "m": "Rétablir l'ISF avec un volet climatique ; impôt sur le revenu à 14 tranches ; fin de la flat tax ; impôt de 2 % sur les patrimoines de plus de 100 millions ; héritage plafonné à 12 millions."
+    },
+    {
+     "th": "Logement",
+     "m": "200 000 logements publics par an et 30 000 logements pour les jeunes sur 5 ans."
+    },
+    {
+     "th": "Écologie & énergie",
+     "m": "−65 % d'émissions d'ici 2033 ; 100 % renouvelable d'ici 2060 ; fermeture progressive du nucléaire (pas au-delà de 60 ans) et arrêt de l'EPR2."
+    },
+    {
+     "th": "Écologie & énergie",
+     "m": "Interdiction immédiate du glyphosate et des néonicotinoïdes ; renationaliser la SNCF ; « règle verte » dans la Constitution."
+    },
+    {
+     "th": "Institutions",
+     "m": "Assemblée constituante pour une 6e République ; référendum d'initiative citoyenne (révocatoire inclus) ; proportionnelle ; fin du 49.3 ; démanteler les groupes de médias de milliardaires."
+    },
+    {
+     "th": "Europe & défense",
+     "m": "Quitter le commandement intégré de l'OTAN puis l'OTAN ; refuser l'objectif de 5 % du PIB pour la défense ; appliquer le programme même contre certains traités européens, en restant dans l'UE et l'euro."
+    },
+    {
+     "th": "Europe & défense",
+     "m": "Permettre à la BCE de prêter directement aux États ; sanctions contre le gouvernement Netanyahou ; cadre diplomatique pour un cessez-le-feu en Ukraine."
+    },
+    {
+     "th": "Santé",
+     "m": "« 100 % Sécu » : remboursement intégral des soins prescrits ; fin de la tarification à l'activité à l'hôpital ; régulation de l'installation des médecins ; légalisation encadrée du cannabis."
+    },
+    {
+     "th": "École & jeunesse",
+     "m": "Gratuité totale de l'école (cantine, transport, fournitures) ; scolarité obligatoire jusqu'à 18 ans ; classes de moins de 19 élèves ; fin de Parcoursup."
+    },
+    {
+     "th": "Sécurité & justice",
+     "m": "Autorité indépendante pour contrôler la police ; interdiction des LBD et grenades de désencerclement ; police de proximité ; dissolution de la BAC et de la BRAV-M."
+    },
+    {
+     "th": "Immigration",
+     "m": "Droit du sol intégral ; carte de séjour de 10 ans comme titre de base ; régularisation des travailleurs, étudiants et parents d'élèves sans papiers ; fermeture des centres de rétention."
+    }
+   ],
+   "effets": {
+    "attend": [
+     "Hausse du pouvoir d'achat et baisse des inégalités.",
+     "Transition écologique planifiée par l'État.",
+     "Une démocratie plus directe avec une nouvelle Constitution."
+    ],
+    "cout": "Pour 2027, LFI annonce 106,4 Md€ de recettes nouvelles contre 81,7 Md€ de dépenses nouvelles. Le chiffrage complet est attendu début 2027. En 2022, l'Institut Montaigne estimait le retour à 60 ans à environ 70 Md€ par an (scénario médian).",
+    "pour": [
+     "Une hausse du SMIC et des minima soutient la consommation des ménages modestes.",
+     "Les recettes viennent surtout des très hauts patrimoines et revenus du capital.",
+     "Investissements massifs dans le logement et l'écologie."
+    ],
+    "contre": [
+     "Coût élevé dans un pays déjà très endetté : ses opposants craignent une hausse des taux d'intérêt et une dégradation de la note de la France.",
+     "Risque de départ de capitaux et de contribuables aisés selon ses critiques.",
+     "Désobéissance aux traités et sortie de l'OTAN : tensions attendues avec les partenaires européens."
+    ]
+   }
+  },
+  {
+   "nom": "Raphaël Glucksmann",
+   "parti": "Place publique (soutenu par le PS)",
+   "bloc": "Gauche",
+   "statut": "Investi",
+   "sondage": "10 %",
+   "total": "279 mesures",
+   "doc": "Programme Place publique + plan écologique du 9 novembre 2026",
+   "note": "",
+   "source": "Votons 2027 / Public Sénat",
+   "url": "https://votons-2027.fr/candidats/glucksmann/programme",
+   "mesures": [
+    {
+     "th": "Salaires & pouvoir d'achat",
+     "m": "SMIC à 1 600 € net dans les deux ans ; baisse de CSG sur les bas salaires."
+    },
+    {
+     "th": "Salaires & pouvoir d'achat",
+     "m": "Leasing social d'1 million de petites voitures électriques à 100 €/mois ; 1 million de pompes à chaleur à 1 €/jour ; chèque énergie de 500 € pour 6 millions de familles (200 € pour 10 millions d'autres)."
+    },
+    {
+     "th": "Retraites",
+     "m": "Abroger la réforme des retraites de 2023."
+    },
+    {
+     "th": "Économie & impôts",
+     "m": "Contribution exceptionnelle d'un an de 5 % sur les patrimoines de plus de 100 millions (environ 50 Md€) ; taxe européenne sur les superprofits pétroliers et gaziers ; taxes sur l'aérien et la consommation ostentatoire."
+    },
+    {
+     "th": "Économie & impôts",
+     "m": "Nouveau livret d'épargne fusionnant Livret A et LDDS, plafond doublé, taux de 2,5 % ; prix plancher pour garantir le revenu des agriculteurs."
+    },
+    {
+     "th": "Travail & social",
+     "m": "Généraliser « Territoires zéro chômeur » ; créer un CDI d'insertion."
+    },
+    {
+     "th": "Logement",
+     "m": "Fonds national pour aider les communes à acheter du foncier et construire du logement abordable ; objectifs de logement social relevés."
+    },
+    {
+     "th": "Écologie & énergie",
+     "m": "200 Md€ d'investissement public sur le quinquennat ; « République écologique » dans l'article 1 de la Constitution ; renouvelables plus que doublés d'ici 2035 en gardant le nucléaire."
+    },
+    {
+     "th": "Écologie & énergie",
+     "m": "Fin de l'exonération de taxe sur le kérosène ; extension de l'interdiction des vols intérieurs courts ; moratoire sur les grands projets routiers."
+    },
+    {
+     "th": "Europe & défense",
+     "m": "Fonds européen de défense de 500 Md€ (emprunt commun) ; proposer d'étendre la dissuasion nucléaire française aux partenaires ; aide militaire renforcée à l'Ukraine ; loi « Achetez européen »."
+    },
+    {
+     "th": "Institutions",
+     "m": "Proportionnelle ; suppression de l'article 16 ; plus de pouvoir au Parlement ; référendum d'initiative citoyenne ; conventions citoyennes."
+    },
+    {
+     "th": "Institutions",
+     "m": "Interdire les réseaux sociaux aux moins de 15 ans ; sortir de la dépendance aux GAFAM en 5 ans."
+    },
+    {
+     "th": "Santé",
+     "m": "Fin de la tarification à l'activité à l'hôpital ; plan de prévention pluriannuel ; santé mentale des jeunes priorité nationale."
+    },
+    {
+     "th": "École & jeunesse",
+     "m": "Hausse continue du salaire des enseignants sur 5 ans ; moins d'élèves par classe en primaire ; refonte de Parcoursup ; bourse transformée en capital formation ; écoles privées intégrées à la carte scolaire."
+    },
+    {
+     "th": "Sécurité & justice",
+     "m": "Police de proximité ; renseignement criminel national contre le narcotrafic ; convention citoyenne sur les drogues (dont le cannabis)."
+    },
+    {
+     "th": "Immigration",
+     "m": "Abroger la loi immigration de 2024 ; force européenne de sauvetage en mer ; fin du règlement de Dublin ; voies légales de migration de travail ; guichets uniques d'accueil."
+    }
+   ],
+   "effets": {
+    "attend": [
+     "Accélérer la sortie des énergies fossiles.",
+     "Améliorer le pouvoir d'achat via l'électrification (voiture, chauffage).",
+     "Une Europe plus forte en défense et en industrie."
+    ],
+    "cout": "200 Md€ d'investissement public sur 5 ans ; la contribution exceptionnelle sur les grands patrimoines rapporterait environ 50 Md€ ; le chèque énergie élargi est estimé à environ 4 Md€.",
+    "pour": [
+     "Investir maintenant pour réduire la facture énergétique et climatique future.",
+     "Aides ciblées sur les ménages modestes et les salariés qui roulent beaucoup.",
+     "Des associations environnementales jugent le financement proposé satisfaisant."
+    ],
+    "contre": [
+     "Une contribution d'un an finance mal des dépenses qui durent plusieurs années.",
+     "Des dépenses supplémentaires dans un contexte de dette élevée.",
+     "Plusieurs mesures européennes (fonds de 500 Md€, réforme des traités) dépendent de l'accord des autres pays de l'UE."
+    ]
+   }
+  },
+  {
+   "nom": "Fabien Roussel",
+   "parti": "Parti communiste français",
+   "bloc": "Gauche",
+   "statut": "Investi",
+   "sondage": "2 %",
+   "total": "196 mesures",
+   "doc": "Livre de campagne 2022 « La France des jours heureux »",
+   "note": "Le programme 2027 n'est pas encore publié : ces mesures datent de 2022 et peuvent évoluer.",
+   "source": "Votons 2027",
+   "url": "https://votons-2027.fr/candidats/roussel/programme",
+   "mesures": [
+    {
+     "th": "Retraites",
+     "m": "Retraite à 60 ans à taux plein."
+    },
+    {
+     "th": "Travail & social",
+     "m": "Semaine de 32 heures sans baisse de salaire."
+    },
+    {
+     "th": "Salaires & pouvoir d'achat",
+     "m": "Carburant plafonné à 1,60 €/L ; −30 % sur l'électricité et le gaz."
+    },
+    {
+     "th": "Économie & impôts",
+     "m": "Rétablir et durcir l'ISF ; supprimer des niches fiscales."
+    },
+    {
+     "th": "Économie & impôts",
+     "m": "Pôle financier public : nationaliser BNP Paribas, Société générale et Axa."
+    },
+    {
+     "th": "Écologie & énergie",
+     "m": "140 Md€ par an pour le climat ; service public de l'énergie avec EDF, Engie et TotalEnergies nationalisés ; service public de l'eau ; transports publics gratuits."
+    },
+    {
+     "th": "École & jeunesse",
+     "m": "Revenu de 850 €/mois pour tous les étudiants ; 90 000 postes d'enseignants de 2027 à 2031 ; repas à 1 € dans toutes les cantines."
+    },
+    {
+     "th": "Santé",
+     "m": "Plan pour les hôpitaux publics ; loi sur la psychiatrie ; pôle public du médicament."
+    },
+    {
+     "th": "Dépenses publiques",
+     "m": "500 000 emplois dans la fonction publique ; fin du recours aux cabinets de conseil privés."
+    },
+    {
+     "th": "Europe & défense",
+     "m": "Fin définitive de la règle des 3 % de déficit ; BCE sous contrôle démocratique ; quitter l'OTAN ; signer le traité d'interdiction des armes nucléaires."
+    },
+    {
+     "th": "Immigration",
+     "m": "Politique d'accueil humaine ; voies légales et sûres de migration."
+    }
+   ],
+   "effets": {
+    "attend": [
+     "Plus de pouvoir d'achat et de temps libre.",
+     "Des services publics renforcés.",
+     "Contrôle public de la finance et de l'énergie."
+    ],
+    "cout": "Pas de chiffrage 2027 publié.",
+    "pour": [
+     "Baisse directe des factures d'énergie et de carburant.",
+     "Plus d'enseignants et de soignants.",
+     "Des étudiants qui peuvent étudier sans travailler à côté."
+    ],
+    "contre": [
+     "Nationaliser de grandes banques et entreprises coûterait des dizaines de milliards en rachat d'actions.",
+     "Passer à 32 heures augmenterait le coût du travail pour les entreprises.",
+     "Dépenses très élevées (140 Md€/an pour le climat) sans financement détaillé."
+    ]
+   }
+  },
+  {
+   "nom": "Marine Tondelier",
+   "parti": "Les Écologistes",
+   "bloc": "Gauche",
+   "statut": "Investie",
+   "sondage": "1 %",
+   "total": "292 mesures",
+   "doc": "Projet 2027 des Écologistes",
+   "note": "Les militants écologistes votent le 13 décembre sur la stratégie pour la présidentielle.",
+   "source": "Votons 2027",
+   "url": "https://votons-2027.fr/candidats/tondelier/programme",
+   "mesures": [
+    {
+     "th": "Salaires & pouvoir d'achat",
+     "m": "Salaire minimum à 2 000 € brut dès 2027 ; prix plafonnés sur un panier de produits essentiels."
+    },
+    {
+     "th": "Économie & impôts",
+     "m": "Rétablir l'ISF ; prêts à taux zéro pour les PME qui réduisent leurs émissions."
+    },
+    {
+     "th": "Logement",
+     "m": "Encadrement des loyers généralisé et durable."
+    },
+    {
+     "th": "Écologie & énergie",
+     "m": "7 Md€ par an d'ici 2032 pour s'adapter au climat ; moratoire sur les mégabassines ; 110 km/h sur autoroute pour les voitures thermiques ; 25 % d'agriculture bio en 2032 ; 120 000 km de pistes cyclables."
+    },
+    {
+     "th": "Santé",
+     "m": "2 000 centres de santé d'ici 2030 ; interdiction des PFAS et perturbateurs endocriniens ; fin des aliments ultra-transformés à la cantine ; lois sur la fin de vie."
+    },
+    {
+     "th": "École & jeunesse",
+     "m": "Classes de 19 élèves en 2032 (12 en éducation prioritaire) ; enseignants +15 % en 5 ans ; chercheurs +10 % la 1re année ; remplacement de Parcoursup."
+    },
+    {
+     "th": "Institutions",
+     "m": "Proportionnelle intégrale ; loi anti-concentration des médias ; loi intégrale contre les violences sexistes et sexuelles (3 Md€) ; AAH +250 €."
+    },
+    {
+     "th": "Sécurité & justice",
+     "m": "Police de proximité ; 9 000 magistrats et 10 000 greffiers en 10 ans ; contrôles d'identité encadrés ; cannabis légal et régulé."
+    },
+    {
+     "th": "Immigration",
+     "m": "Droit du sol sans condition ; accès aux soins et à l'école pour les exilés ; voies d'immigration légales et sûres."
+    },
+    {
+     "th": "Europe & défense",
+     "m": "Soutien militaire et politique à l'Ukraine ; arrêt des importations de gaz, d'uranium et d'engrais russes ; budget de l'UE à 2 % du PIB européen en 2035."
+    }
+   ],
+   "effets": {
+    "attend": [
+     "Accélérer la transition écologique et l'adaptation au climat.",
+     "Plus de justice sociale.",
+     "Meilleure santé publique."
+    ],
+    "cout": "Pas de chiffrage global publié.",
+    "pour": [
+     "Prévention en santé et environnement qui peut réduire des coûts futurs.",
+     "Plus de moyens pour la justice et l'école.",
+     "Protection des locataires contre la hausse des loyers."
+    ],
+    "contre": [
+     "Un salaire minimum à 2 000 € brut serait une hausse marquée du coût du travail.",
+     "L'encadrement généralisé des loyers peut réduire l'offre de logements à louer, selon ses opposants.",
+     "Plusieurs mesures (110 km/h, fin des mégabassines) sont contestées par une partie des agriculteurs et automobilistes."
+    ]
+   }
+  },
+  {
+   "nom": "Gabriel Attal",
+   "parti": "Renaissance",
+   "bloc": "Centre",
+   "statut": "Déclaré",
+   "sondage": "4 %",
+   "total": "137 mesures",
+   "doc": "Programme sur attalpresident.fr",
+   "note": "Accord de principe annoncé le 17 novembre pour une primaire en janvier avec d'autres candidats de la droite et du centre.",
+   "source": "Votons 2027",
+   "url": "https://votons-2027.fr/candidats/attal/programme",
+   "mesures": [
+    {
+     "th": "Dépenses publiques",
+     "m": "150 Md€ d'économies sans hausse d'impôts pendant le quinquennat ; poursuite de la baisse des impôts de production."
+    },
+    {
+     "th": "Dépenses publiques",
+     "m": "100 000 postes en moins dans l'État et les collectivités, sans licenciement ; supprimer un échelon de collectivité."
+    },
+    {
+     "th": "Retraites",
+     "m": "Pilier de capitalisation à côté de la répartition, ouvert à tous."
+    },
+    {
+     "th": "Économie & impôts",
+     "m": "Taxes ciblées sur les produits chinois vendus à perte (acier, voitures électriques, panneaux solaires) et contrôle des investissements chinois."
+    },
+    {
+     "th": "École & jeunesse",
+     "m": "Classes de moins de 20 élèves ; certificat d'études en fin de CM2 ; groupes de niveau en maths et français au collège dès 2027 ; barème national des sanctions."
+    },
+    {
+     "th": "École & jeunesse",
+     "m": "Référendum sur l'interdiction des réseaux sociaux aux moins de 15 ans."
+    },
+    {
+     "th": "Sécurité & justice",
+     "m": "Comparution immédiate pour les mineurs récidivistes ; perpétuité réelle pour les violeurs en série ; fichiers police, justice et Éducation nationale reliés ; délit de squat avec expulsion sous 48 h."
+    },
+    {
+     "th": "Immigration",
+     "m": "Quotas par métier, origine et nationalité votés tous les deux ans ; système à points inspiré du Canada ; « préférence travail » dans la Constitution ; regroupement familial durci ; réforme de Schengen."
+    },
+    {
+     "th": "Europe & défense",
+     "m": "« États-Unis d'Europe » après un référendum européen ; dépendance militaire hors Europe divisée par deux ; bouclier européen anti-missiles et drones ; politique européenne de l'IA."
+    },
+    {
+     "th": "Institutions",
+     "m": "350 députés et 200 sénateurs ; journée référendaire annuelle ; silence de l'administration au bout de deux mois = accord."
+    },
+    {
+     "th": "Écologie & énergie",
+     "m": "Baisse des émissions à 5 % par an d'ici 2030 ; électricité vers 75 €/MWh ; programme de 14 EPR ; ministère de l'Eau."
+    },
+    {
+     "th": "Santé",
+     "m": "Un assistant médical IA pour chaque Français, en appui des médecins."
+    }
+   ],
+   "effets": {
+    "attend": [
+     "Retour vers l'équilibre des comptes publics (zéro déficit visé en 2037).",
+     "Une école plus exigeante.",
+     "Une immigration choisie selon les besoins économiques."
+    ],
+    "cout": "Effort de 120 à 150 Md€ ; les 100 000 postes en moins rapporteraient environ 7 Md€ par an ; environ deux tiers des économies viendraient des dépenses sociales.",
+    "pour": [
+     "Trajectoire budgétaire présentée comme rassurante pour les marchés et les partenaires européens.",
+     "Pas de hausse d'impôts promise.",
+     "Investissement européen dans l'IA et la défense."
+    ],
+    "contre": [
+     "Faire porter deux tiers des économies sur les dépenses sociales touche les aides et prestations.",
+     "Ses concurrents lui reprochent le bilan budgétaire du camp présidentiel depuis 2017.",
+     "Les « États-Unis d'Europe » supposent l'accord des autres pays et des réformes de traités."
+    ]
+   }
+  },
+  {
+   "nom": "Édouard Philippe",
+   "parti": "Horizons",
+   "bloc": "Centre",
+   "statut": "Déclaré",
+   "sondage": "8 %",
+   "total": "142 propositions (volume 1)",
+   "doc": "Volume 1 du programme (18 novembre 2026)",
+   "note": "",
+   "source": "Votons 2027 / Public Sénat",
+   "url": "https://votons-2027.fr/candidats/philippe/programme",
+   "mesures": [
+    {
+     "th": "Retraites",
+     "m": "Âge de départ à 65 ans et 45 ans de cotisation en moins de 10 ans ; épargne retraite par capitalisation pour tous les salariés (500 € versés par l'État au 1er emploi) ; un tiers des actifs pourrait partir avant 65 ans."
+    },
+    {
+     "th": "Dépenses publiques",
+     "m": "250 000 postes de fonctionnaires en moins (1 départ sur 3 non remplacé) ; statut réservé au régalien et aux enseignants ; déficit à 2-2,5 %."
+    },
+    {
+     "th": "Économie & impôts",
+     "m": "−50 Md€ d'impôts de production financés par −50 Md€ d'aides aux entreprises."
+    },
+    {
+     "th": "Travail & social",
+     "m": "Sortir des 35 heures (temps de travail fixé par l'entreprise, heures sup défiscalisées) ; chômage limité à 12 mois sauf seniors ; RSA −30 % de bénéficiaires ; 3 jours de carence pour tous ; privatisation de France Travail."
+    },
+    {
+     "th": "Salaires & pouvoir d'achat",
+     "m": "Allocation familiale unique de 350 €/mois dès le 1er enfant ; pas d'impôt sur le revenu les 3 premières années de l'enfant ; pas de frais de notaire pour un 1er achat avant 35 ans."
+    },
+    {
+     "th": "École & jeunesse",
+     "m": "Chefs d'établissement libres sur méthodes, horaires, uniforme et recrutement ; enseignants +20 % ; moins d'élèves en maternelle et primaire ; tutorat public avec assistant IA ; téléphone interdit au collège."
+    },
+    {
+     "th": "Immigration",
+     "m": "Diviser l'immigration par deux ; quotas ; suspendre le regroupement familial pendant le quinquennat ; dénoncer l'accord franco-algérien de 1968 ; fin de l'asile à vie."
+    },
+    {
+     "th": "Sécurité & justice",
+     "m": "Peines minimales pour les violences graves ; « état d'urgence narcotrafic » avec reconnaissance faciale ciblée ; 30 000 places de prison ; suppression du juge de l'application des peines."
+    },
+    {
+     "th": "Sécurité & justice",
+     "m": "Réservistes de 45 000 à 250 000 ; service militaire volontaire de 3 000 à 50 000 places par an."
+    },
+    {
+     "th": "Europe & défense",
+     "m": "Protéger le marché européen face à la concurrence chinoise ; union des marchés de capitaux ; doubler la puissance de calcul IA européenne ; « Buy European Tech Act »."
+    },
+    {
+     "th": "Écologie & énergie",
+     "m": "8 EPR de plus que les 6 prévus ; prix du carbone aux frontières ; fonds d'adaptation de 2 Md€ par an ; rivières baignables."
+    },
+    {
+     "th": "Santé",
+     "m": "Stabiliser les dépenses de santé en misant sur la prévention et la technologie."
+    }
+   ],
+   "effets": {
+    "attend": [
+     "Retraites financées durablement.",
+     "Plus de travail et de compétitivité.",
+     "Retour vers l'équilibre des finances publiques."
+    ],
+    "cout": "Déficit ramené à 2-2,5 % du PIB sur le quinquennat avec une « double règle d'or » ; baisse d'impôts de production compensée par moins d'aides aux entreprises.",
+    "pour": [
+     "Repousser l'âge de départ est un levier classique pour financer des retraites avec une population vieillissante.",
+     "Les familles et les jeunes acheteurs sont aidés.",
+     "Les entreprises paient moins d'impôts de production, ce qui peut aider l'industrie."
+    ],
+    "contre": [
+     "65 ans et 45 annuités : une mesure très impopulaire, à laquelle les syndicats se sont toujours opposés pour les reculs d'âge précédents.",
+     "250 000 postes en moins peuvent dégrader certains services publics.",
+     "Limiter le chômage à 12 mois et réduire le RSA pèse sur les plus précaires."
+    ]
+   }
+  },
+  {
+   "nom": "Nicolas Dupont-Aignan",
+   "parti": "Debout la France",
+   "bloc": "Droite",
+   "statut": "Déclaré",
+   "sondage": "2 %",
+   "total": "554 mesures",
+   "doc": "Projet sur debout-la-france.fr",
+   "note": "",
+   "source": "Votons 2027",
+   "url": "https://votons-2027.fr/candidats/dupont-aignan/programme",
+   "mesures": [
+    {
+     "th": "Europe & défense",
+     "m": "Quitter l'Union européenne ; quitter le marché européen de l'électricité ; quitter le commandement intégré de l'OTAN ; paix en Ukraine et nouveau partenariat avec la Russie."
+    },
+    {
+     "th": "Économie & impôts",
+     "m": "75 % des achats publics réservés au « fabriqué en France » ; normes divisées par deux ; fin des ZFE."
+    },
+    {
+     "th": "Salaires & pouvoir d'achat",
+     "m": "Carburant −40 centimes par litre ; heures supplémentaires défiscalisées jusqu'à 300 h par an."
+    },
+    {
+     "th": "Travail & social",
+     "m": "10 000 € placés pour chaque nouveau-né, bloqués jusqu'à la retraite."
+    },
+    {
+     "th": "Dépenses publiques",
+     "m": "Suppression progressive d'agences de l'État (ADEME, ARS…) : coût ramené de 80 à 20 Md€ par an."
+    },
+    {
+     "th": "Institutions",
+     "m": "Référendum d'initiative citoyenne ; mandat présidentiel de 7 ans avec référendum de mi-mandat ; 500 députés ; argent liquide protégé par la Constitution."
+    },
+    {
+     "th": "Sécurité & justice",
+     "m": "+10 000 policiers et gendarmes ; présomption de légitime défense ; perpétuité réelle ; référendum sur la peine de mort pour les meurtres d'enfants ; majorité pénale à 16 ans."
+    },
+    {
+     "th": "Immigration",
+     "m": "Sortir de Schengen et 10 000 agents aux frontières ; asile demandé uniquement à la frontière ; regroupement familial très limité ; suppression de l'AME."
+    },
+    {
+     "th": "École & jeunesse",
+     "m": "Uniforme et vouvoiement ; +30 % d'heures de français et maths ; méthode syllabique ; brevet obligatoire pour entrer au lycée ; enseignants +15 % en 4 ans."
+    },
+    {
+     "th": "Écologie & énergie",
+     "m": "Fin des aides à l'éolien et au solaire ; nucléaire à 70 % minimum ; MaPrimeRénov' doublée ; lutte contre l'obsolescence programmée."
+    },
+    {
+     "th": "Santé",
+     "m": "Arrêt des fermetures de maternités, un hôpital à moins de 45 minutes ; AAH portée à environ 1 337 € en cas de handicap sévère."
+    }
+   ],
+   "effets": {
+    "attend": [
+     "Retrouver la souveraineté nationale hors de l'UE.",
+     "Plus de sécurité et moins d'immigration.",
+     "Soutien à l'industrie française et au pouvoir d'achat."
+    ],
+    "cout": "Pas de chiffrage indépendant publié.",
+    "pour": [
+     "La commande publique soutiendrait la production française.",
+     "Baisse immédiate du prix du carburant.",
+     "Plus de policiers et de gendarmes."
+    ],
+    "contre": [
+     "Une sortie de l'UE aurait des effets économiques lourds selon la plupart des économistes, comme l'a montré le Brexit.",
+     "Réserver 75 % des achats publics au made in France est incompatible avec les règles européennes et internationales actuelles.",
+     "La baisse des taxes sur le carburant réduit les recettes de l'État."
+    ]
+   }
+  },
+  {
+   "nom": "David Lisnard",
+   "parti": "Nouvelle Énergie",
+   "bloc": "Droite",
+   "statut": "Déclaré",
+   "sondage": "12 %",
+   "total": "245 mesures",
+   "doc": "Programme sur unenouvelleenergie.fr",
+   "note": "",
+   "source": "Votons 2027 / L'Essentiel de l'Éco",
+   "url": "https://votons-2027.fr/candidats/lisnard/programme",
+   "mesures": [
+    {
+     "th": "Salaires & pouvoir d'achat",
+     "m": "Augmenter le salaire net par une forte baisse des cotisations (jusqu'à 400 € de plus par mois selon le candidat)."
+    },
+    {
+     "th": "Dépenses publiques",
+     "m": "80 Md€ d'économies la 1re année, au moins 200 Md€ par an à la fin du quinquennat ; ordonnances pour supprimer la moitié des 1 200 agences (480 000 agents) ; gouvernement de 12 ministres."
+    },
+    {
+     "th": "Économie & impôts",
+     "m": "Suppression de la C3S et de la CVAE : impôts de production de 2 % à 1 % du PIB ; fiscalité écologique à prélèvements constants."
+    },
+    {
+     "th": "Travail & social",
+     "m": "Contrat de travail unique (fusion CDI/CDD) ; temps de travail fixé dans l'entreprise, heures sup majorées de 10 % par défaut ; charges négatives pour embaucher des allocataires du RSA."
+    },
+    {
+     "th": "Retraites",
+     "m": "Pension socle par répartition dès 65 ans, minimum vieillesse de 1 000 €/mois, et capitalisation."
+    },
+    {
+     "th": "Immigration",
+     "m": "Titres de séjour divisés par huit ; fin du droit du sol automatique ; primauté nationale sur la CJUE et la CEDH dans la Constitution ; AME remplacée par une aide d'urgence ; revoir l'accord franco-algérien de 1968."
+    },
+    {
+     "th": "Institutions",
+     "m": "Transférer l'essentiel des compétences non régaliennes aux collectivités ; principe de responsabilité à la place du principe de précaution."
+    },
+    {
+     "th": "École & jeunesse",
+     "m": "Chèque-éducation (public ou privé) ; chefs d'établissement libres de recruter et d'exclure ; certificat de fin de primaire pour entrer au collège ; enseignants +20 % en 5 ans contre réorganisation ; latin, grec et philo dès le primaire."
+    },
+    {
+     "th": "Sécurité & justice",
+     "m": "Majorité pénale à 16 ans ; fin des réductions de peine automatiques ; peines planchers pour récidive ; personnel de justice doublé ; police municipale armée dans les communes volontaires."
+    },
+    {
+     "th": "Santé",
+     "m": "Maisons de santé dans chaque canton ; doubler les étudiants en médecine d'ici 2030 ; supprimer les ARS ; consortium pharmaceutique européen type Airbus."
+    },
+    {
+     "th": "Écologie & énergie",
+     "m": "Nucléaire : réacteurs à 60 ans, nouveaux EPR et petits réacteurs ; autoriser les nouvelles techniques génomiques."
+    },
+    {
+     "th": "Europe & défense",
+     "m": "Nouveau traité pour démocratiser l'UE ; référendum possible quand une règle européenne bloque la souveraineté ; clauses miroirs sur les importations agricoles."
+    }
+   ],
+   "effets": {
+    "attend": [
+     "Hausse nette des salaires.",
+     "Un État plus petit et décentralisé.",
+     "Relance de l'activité et de l'investissement."
+    ],
+    "cout": "200 Md€ d'économies par an visés, dont 120 Md€ rendus aux salariés, 40 Md€ aux entreprises et 40 Md€ aux comptes publics.",
+    "pour": [
+     "Le travail paierait nettement mieux.",
+     "Moins d'impôts de production pour l'industrie.",
+     "Simplification administrative."
+    ],
+    "contre": [
+     "Seuls 40 Md€ servent à réduire le déficit, ce qui en couvre à peine plus du quart.",
+     "Supprimer la moitié des agences sans dégrader les services est jugé très difficile par ses critiques.",
+     "Faire primer la Constitution sur la CJUE et la CEDH entrerait en conflit avec les engagements européens."
+    ]
+   }
+  },
+  {
+   "nom": "Bruno Retailleau",
+   "parti": "Les Républicains",
+   "bloc": "Droite",
+   "statut": "Investi",
+   "sondage": "4 %",
+   "total": "133 mesures",
+   "doc": "Programme LR (plan d'économies du 12 octobre et mesures publiées)",
+   "note": "Accord de principe annoncé le 17 novembre pour une primaire en janvier avec d'autres candidats de la droite et du centre.",
+   "source": "Votons 2027 / Public Sénat / LCP",
+   "url": "https://votons-2027.fr/candidats/retailleau/programme",
+   "mesures": [
+    {
+     "th": "Dépenses publiques",
+     "m": "197 Md€ d'économies d'ici 2032 (96 sur l'État, dont 400 000 fonctionnaires non remplacés ; 91 sur le social, dont 42 sur les retraites) ; 3 jours de carence dans la fonction publique."
+    },
+    {
+     "th": "Salaires & pouvoir d'achat",
+     "m": "−30 Md€ de cotisations par an, moitié pour les salariés (environ 500 € nets par an au salaire médian) ; « zéro cotisation » au-delà de 1 623 heures par an."
+    },
+    {
+     "th": "Travail & social",
+     "m": "Compte social unique plafonné à 70 % du SMIC net par adulte ; revenu familial de 240 € par enfant et par mois dès le 1er enfant."
+    },
+    {
+     "th": "Institutions",
+     "m": "Référendum ouvert à tout sujet ; « dernier mot » au peuple ou au Congrès après une censure du Conseil constitutionnel ; clause de sauvegarde nationale face aux traités ; laïcité définie dans la Constitution."
+    },
+    {
+     "th": "Immigration",
+     "m": "Fin du droit du sol ; naturalisation après 10 ans ; 5 ans de résidence avant les aides ; suppression de l'AME ; rétention jusqu'à 24 mois pour les profils dangereux ; moyens contre l'immigration irrégulière portés à 4 Md€/an."
+    },
+    {
+     "th": "Sécurité & justice",
+     "m": "Droit à la sécurité dans la Constitution ; moyens de l'IA de défense ×5 ; plan « Vauban » numérique (cloud souverain)."
+    },
+    {
+     "th": "École & jeunesse",
+     "m": "Fin de la carte scolaire ; 1 000 écoles publiques innovantes d'ici 2032 ; salaire de début des enseignants aligné sur la moyenne européenne (+135 € net)."
+    },
+    {
+     "th": "Écologie & énergie",
+     "m": "Retirer le principe de précaution de la Charte de l'environnement par référendum ; centrales nucléaires jusqu'à 80 ans ; 6 EPR2 puis 8 de plus."
+    },
+    {
+     "th": "Europe & défense",
+     "m": "Écarter le droit européen contraire à la Constitution ; clauses de réciprocité commerciale ; taxe carbone aux frontières étendue."
+    }
+   ],
+   "effets": {
+    "attend": [
+     "Déficit sous 3 % et baisse de la dette.",
+     "Le travail mieux récompensé que l'assistance.",
+     "Forte baisse de l'immigration."
+    ],
+    "cout": "197 Md€ d'économies sur 5 ans, dont 146 Md€ pour réduire la dépense et la dette, et 51 à 56 Md€ rendus en baisses d'impôts et de cotisations.",
+    "pour": [
+     "Plan d'économies détaillé ligne par ligne.",
+     "Hausse du salaire net et aide aux familles dès le 1er enfant.",
+     "Fermeté sur l'immigration, une attente forte dans les sondages."
+    ],
+    "contre": [
+     "400 000 postes non remplacés peuvent toucher les services publics.",
+     "Plafonner les aides à 70 % du SMIC pèse sur les ménages les plus pauvres.",
+     "Le « dernier mot » face au Conseil constitutionnel réduirait le contrôle des juges, selon de nombreux juristes."
+    ]
+   }
+  },
+  {
+   "nom": "Marine Le Pen",
+   "parti": "Rassemblement national",
+   "bloc": "Extrême droite",
+   "statut": "Déclarée",
+   "sondage": "33 %",
+   "total": "98 mesures",
+   "doc": "Mesures publiées sur rassemblementnational.fr + contre-budget d'octobre 2026",
+   "note": "Sa candidature dépend d'un pourvoi en cassation sur son inéligibilité (décision attendue d'ici début avril 2027). Si elle ne peut pas se présenter, Jordan Bardella serait candidat.",
+   "source": "Votons 2027 / Public Sénat",
+   "url": "https://votons-2027.fr/candidats/le-pen/programme",
+   "mesures": [
+    {
+     "th": "Salaires & pouvoir d'achat",
+     "m": "TVA sur carburants, fioul, gaz et électricité ramenée de 20 % à 5,5 % ; abandon de la taxe carbone européenne ETS2."
+    },
+    {
+     "th": "Économie & impôts",
+     "m": "Pas d'impôt sur le revenu pour les moins de 30 ans ; renationaliser les autoroutes (péages −15 %) ; privatiser l'audiovisuel public (fin de la redevance)."
+    },
+    {
+     "th": "Retraites",
+     "m": "Minimum vieillesse à 1 000 €/mois et petites retraites revalorisées ; départ à 60 ans pour ceux qui ont commencé avant 20 ans avec 40 annuités."
+    },
+    {
+     "th": "Dépenses publiques",
+     "m": "Environ 140 Md€ d'économies d'ici 2032 (immigration, contribution à l'UE, réorganisation de l'État)."
+    },
+    {
+     "th": "Immigration",
+     "m": "Asile demandé uniquement depuis l'étranger ; aides sociales réservées aux Français et 5 ans de travail pour certaines prestations ; fin du droit du sol ; expulsion des étrangers en situation irrégulière, délinquants et criminels."
+    },
+    {
+     "th": "Sécurité & justice",
+     "m": "Peines planchers ; fin des réductions de peine automatiques ; présomption de légitime défense pour les policiers ; 85 000 places de prison en 2027."
+    },
+    {
+     "th": "Europe & défense",
+     "m": "Budget de la défense à 55 Md€ d'ici 2027 ; baisse de la contribution française au budget de l'UE."
+    },
+    {
+     "th": "Institutions",
+     "m": "Référendum d'initiative citoyenne ; proportionnelle ; ministère d'État de la Mer et de l'Outre-mer."
+    },
+    {
+     "th": "Santé",
+     "m": "Plan d'urgence santé de 20 Md€ ; arrêt des fermetures de lits et de maternités ; suppression des ARS ; AAH déconjugalisée."
+    },
+    {
+     "th": "École & jeunesse",
+     "m": "100 000 logements étudiants en 5 ans ; programmes recentrés sur français, maths et histoire ; uniforme au primaire et au collège ; enseignants revalorisés."
+    },
+    {
+     "th": "Écologie & énergie",
+     "m": "Arrêt de l'éolien et démantèlement progressif des parcs ; relance du nucléaire et de l'hydroélectricité ; sortie du marché européen de l'électricité."
+    }
+   ],
+   "effets": {
+    "attend": [
+     "Baisse rapide des factures d'énergie.",
+     "Moins d'immigration et plus de sécurité.",
+     "Plus de souveraineté nationale, notamment énergétique."
+    ],
+    "cout": "La baisse de TVA sur l'énergie est estimée entre 11 et 17 Md€ par an selon les experts. Le RN annonce environ 140 Md€ d'économies d'ici 2032 ; l'Institut de l'Entreprise n'en retrouve qu'environ la moitié.",
+    "pour": [
+     "Aide directe aux ménages, notamment ceux qui dépendent de la voiture et du fioul.",
+     "Répond à des attentes fortes sur l'immigration et la sécurité exprimées dans les sondages.",
+     "Le nucléaire fournit une électricité pilotable et peu carbonée."
+    ],
+    "contre": [
+     "En valeur, une baisse de TVA sur l'énergie profite davantage aux ménages aisés et nécessite une dérogation européenne.",
+     "Le chiffrage des économies est contesté par plusieurs instituts et par ses concurrents.",
+     "La priorité nationale et la fin du droit du sol supposent de changer la Constitution et heurtent le droit européen."
+    ]
+   }
+  },
+  {
+   "nom": "Éric Zemmour",
+   "parti": "Reconquête",
+   "bloc": "Extrême droite",
+   "statut": "Déclaré",
+   "sondage": "3 %",
+   "total": "76 mesures",
+   "doc": "Programme européennes 2024 + annonces de candidature (10 novembre 2026)",
+   "note": "Pas encore de programme 2027 complet : la plupart des mesures viennent de son programme pour les européennes de 2024.",
+   "source": "Votons 2027",
+   "url": "https://votons-2027.fr/candidats/zemmour/programme",
+   "mesures": [
+    {
+     "th": "Immigration",
+     "m": "Expulser tous les délinquants étrangers, détenus ou non ; quitter la CEDH ; couper les subventions aux ONG d'aide aux migrants ; interdire les Frères musulmans ; selon ses annonces de candidature, expulser aussi les chômeurs étrangers."
+    },
+    {
+     "th": "Sécurité & justice",
+     "m": "Coordination européenne antidrogue ; contrôle renforcé des marchandises dans les ports ; sanctions et saisies contre les États et sociétés liés aux narcotrafiquants."
+    },
+    {
+     "th": "Europe & défense",
+     "m": "Remplacer la Commission européenne par un secrétariat sous l'autorité des États ; primauté du droit national ; refus de tout élargissement de l'UE ; refus d'une armée européenne et de partager la dissuasion."
+    },
+    {
+     "th": "Économie & impôts",
+     "m": "Contribution française à l'UE réduite de 20 % ; droits de douane de 50 % sur les voitures électriques chinoises ; suspendre les accords de libre-échange ; deux normes supprimées pour une créée."
+    },
+    {
+     "th": "Écologie & énergie",
+     "m": "Fin de l'interdiction des voitures thermiques en 2035 ; plan européen de 500 Md€ pour le nucléaire ; fin des aides à l'éolien ; suppression de la directive sur la performance énergétique des logements."
+    },
+    {
+     "th": "Santé",
+     "m": "1 000 médecins salariés par l'État dans les déserts médicaux ; garde obligatoire des médecins ; AME remplacée par une aide d'urgence ; 3 jours de carence pour les fonctionnaires."
+    },
+    {
+     "th": "École & jeunesse",
+     "m": "Mesures natalistes (prêts à taux zéro, primes de naissance) ; Erasmus réservé aux jeunes Européens."
+    },
+    {
+     "th": "Institutions",
+     "m": "Protéger l'argent liquide face à l'euro numérique ; abolition de la GPA dans l'UE ; fin des financements publics aux associations jugées « woke »."
+    }
+   ],
+   "effets": {
+    "attend": [
+     "Forte baisse de l'immigration.",
+     "Une UE réduite à une coopération entre États.",
+     "Protection de l'industrie face à la Chine."
+    ],
+    "cout": "Pas de chiffrage 2027 publié.",
+    "pour": [
+     "Réponse radicale aux inquiétudes sur l'immigration et la sécurité.",
+     "Défense de l'industrie automobile européenne face aux importations chinoises.",
+     "Relance massive du nucléaire."
+    ],
+    "contre": [
+     "Quitter la CEDH isolerait la France parmi les démocraties européennes, selon ses opposants.",
+     "Supprimer la Commission exige de modifier les traités à l'unanimité des 27 pays.",
+     "Des droits de douane élevés exposent à des représailles commerciales chinoises."
+    ]
+   }
+  },
+  {
+   "nom": "Teddy Riner",
+   "parti": "Sans étiquette",
+   "bloc": "Non classé",
+   "statut": "Déclaré",
+   "sondage": "2 %",
+   "total": "",
+   "doc": "Pas encore de programme publié",
+   "note": "Candidature déclarée le 9 novembre 2026.",
+   "source": "Votons 2027",
+   "url": "https://votons-2027.fr/candidats/riner/programme",
+   "mesures": [],
+   "effets": null
+  },
+  {
+   "nom": "Dominique de Villepin",
+   "parti": "La France humaniste",
+   "bloc": "Non classé",
+   "statut": "Déclaré",
+   "sondage": "2 %",
+   "total": "234 mesures",
+   "doc": "« Réussir à nouveau »",
+   "note": "Candidature officialisée le 20 novembre 2026.",
+   "source": "Votons 2027",
+   "url": "https://votons-2027.fr/candidats/villepin/programme",
+   "mesures": [
+    {
+     "th": "Dépenses publiques",
+     "m": "Trajectoire de déficit fixée par loi organique, majorité des 3/5 pour s'en écarter ; déficit sous 3 % en 2031 ; commission d'enquête sur la dérive des comptes."
+    },
+    {
+     "th": "Salaires & pouvoir d'achat",
+     "m": "Prix du carburant encadré entre 1,75 € et 2,50 € le litre ; prix du gaz encadré."
+    },
+    {
+     "th": "Institutions",
+     "m": "Quatre conseils permanents auprès du Président (Territoires, Outre-mer, IA, Sécurité nationale) ; cinq priorités présidentielles (grande pauvreté, savoirs de base, violences faites aux femmes et enfants, morts au travail, espaces naturels)."
+    },
+    {
+     "th": "Sécurité & justice",
+     "m": "Procureur général de la Nation élu pour 6 ans ; magistrats à la moyenne européenne en 10 ans ; aide juridictionnelle élargie ; viols jugés en cour d'assises avec jurés."
+    },
+    {
+     "th": "Europe & défense",
+     "m": "Conseil de sécurité européen à cinq grands pays ; pilier européen dans l'OTAN ; « DARPA » européenne pour l'IA, les drones, le quantique et le spatial."
+    },
+    {
+     "th": "École & jeunesse",
+     "m": "Budget de l'éducation protégé (environ +20 % par élève en 10 ans) ; école inclusive ; service public de la petite enfance ; 50 % de femmes dans les formations d'ingénieurs et du numérique d'ici 2035."
+    },
+    {
+     "th": "Santé",
+     "m": "+50 % de dépenses de prévention ; parcours de soins coordonnés pour les maladies chroniques ; accès rapide aux soins (centres de santé, téléconsultation)."
+    },
+    {
+     "th": "Immigration",
+     "m": "Accords de réadmission avec les pays d'origine ; moitié des centres de rétention pour les OQTF dangereux ; enregistrement biométrique ; loi pluriannuelle avec objectifs annuels."
+    },
+    {
+     "th": "Écologie & énergie",
+     "m": "Neutralité carbone 2050 et plafond de 2 t de CO₂ par habitant dans la Constitution ; nucléaire et renouvelables ; poursuite des 6 EPR2."
+    }
+   ],
+   "effets": {
+    "attend": [
+     "Redressement progressif des comptes publics.",
+     "Une justice plus indépendante et plus rapide.",
+     "Une Europe plus autonome en défense et technologie."
+    ],
+    "cout": "Pas de chiffrage indépendant publié ; déficit visé à 2,9 % en 2031 avec une hypothèse de croissance de 0,8 %.",
+    "pour": [
+     "Une règle budgétaire contraignante et contrôlée par le juge.",
+     "Plus de moyens pour la justice et la prévention.",
+     "Stabilité des prix de l'énergie pour les ménages."
+    ],
+    "contre": [
+     "Un prix plancher du carburant signifie plus de taxes quand le pétrole est bon marché.",
+     "Élire un procureur risque de politiser la justice, selon certains juristes.",
+     "Trajectoire budgétaire plus lente que celle d'autres candidats."
+    ]
+   }
+  }
+ ],
+ "autres": "Autres candidats déclarés (programme non publié ou peu détaillé) : François Asselineau (UPR), Delphine Batho (Génération écologie), Olivier Becht, Xavier Bertrand (Nous France), Karim Bouamrane (PS), Juan Branco (Les Ruches), Bernard Cazeneuve, Clara Egger (Solution démocratique), Anasse Kazib (Révolution permanente), Selma Labib (NPA-Révolutionnaires), Francis Lalanne, Jean Lassalle (Résistons), Mira Markovic (Parti animaliste), Antoine Mikolajczak (Equinoxe), Florian Philippot (Les Patriotes), Gilles Platret, Natacha Polony, Erwan Rohou (Mouvement écologiste indépendant) et d'autres.",
+ "retires": "Se sont retirés : Clémentine Autain, Jérôme Guedj, Ségolène Royal, François Ruffin. François Hollande n'a pas encore dit s'il serait candidat."
+}

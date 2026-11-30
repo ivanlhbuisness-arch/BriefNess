@@ -1,0 +1,778 @@
+{
+ "date": "2026-11-30",
+ "edition": "Lundi 30 novembre 2026",
+ "une": {
+  "rubrique": "ecommerce",
+  "titre": "Black Friday record : 13,1 milliards $ en ligne, et les agents IA commencent à acheter",
+  "resume": "Les ventes en ligne américaines battent un record pour la 5e année de suite, et le trafic envoyé par les IA vers les boutiques a doublé.",
+  "detail": "Selon Adobe Analytics, les Américains ont dépensé 13,1 milliards de dollars en ligne le jour du Black Friday, soit +11,1 % sur un an, au-dessus des prévisions (12,9 milliards).\nLe trafic arrivant sur les sites marchands depuis des assistants IA a doublé par rapport à 2025.\nChez Shopify, les ventes passées par des agents IA ont été multipliées par environ 3,3.\nAdobe attend plus de 15 milliards de dollars pour le Cyber Monday d'aujourd'hui : ce serait la première journée de l'histoire au-dessus de ce seuil.",
+  "pourquoi": "Les clients commencent à acheter via ChatGPT et les autres IA : une boutique qui n'est pas visible par les IA rate une partie des ventes.",
+  "apporte": "Une preuve chiffrée que le « commerce par agents IA » n'est plus un concept mais un vrai canal de vente.",
+  "impacts": [
+   {
+    "secteur": "E-commerce",
+    "effet": "Il faut des fiches produits claires (prix, stock, photos, descriptions) que les IA peuvent lire et recommander."
+   },
+   {
+    "secteur": "Marketing",
+    "effet": "Une partie du trafic ne passe plus par Google ou les pubs : le référencement dans les IA devient un nouveau levier."
+   },
+   {
+    "secteur": "Produits digitaux",
+    "effet": "Les acheteurs comparent via l'IA : prix et promesse doivent être limpides dès la première ligne."
+   }
+  ],
+  "source": "Digital Commerce 360 / Adobe",
+  "url": "https://www.digitalcommerce360.com/article/black-friday-ecommerce-sales/"
+ },
+ "chiffres": [
+  {
+   "label": "Black Friday US en ligne",
+   "valeur": "13,1 Md$",
+   "variation": "+11,1 % sur un an",
+   "sens": "up"
+  },
+  {
+   "label": "Shopify, Black Friday",
+   "valeur": "7,6 Md$",
+   "variation": "+21 % sur un an",
+   "sens": "up"
+  },
+  {
+   "label": "Bitcoin",
+   "valeur": "59 352 $",
+   "variation": "−23 % sur novembre",
+   "sens": "dn"
+  },
+  {
+   "label": "Ether",
+   "valeur": "1 656 $",
+   "variation": "−2,6 % sur 7 jours",
+   "sens": "dn"
+  },
+  {
+   "label": "Anthropic (ANT)",
+   "valeur": "100 $",
+   "variation": "repasse ce seuil",
+   "sens": "up"
+  }
+ ],
+ "actions": [
+  {
+   "titre": "Tu vends sur Shopify ?",
+   "texte": "Vérifie le réglage « Agentic Storefronts » : ChatGPT peut désormais passer commande sur ta boutique, et c'est activé par défaut pour les boutiques éligibles (clients US)."
+  },
+  {
+   "titre": "Rends tes produits lisibles par les IA",
+   "texte": "Titre clair, prix, stock, photos et description précise : le trafic venant des IA a doublé pendant le Black Friday."
+  },
+  {
+   "titre": "Un concours à saisir",
+   "texte": "Le Concours Entrepreneuriat à Impact accepte les projets d'étudiants jusqu'au 31 décembre, même au stade de l'idée."
+  }
+ ],
+ "rubriques": [
+  {
+   "id": "ia",
+   "nom": "IA : nouveautés",
+   "groupe": "Business en ligne",
+   "portee": "Monde entier",
+   "articles": [
+    {
+     "titre": "OpenAI lance GPT-6.2 Astra et GPT-6.2 Sol",
+     "resume": "Deux nouveaux modèles pour le travail pro : Astra pour les projets complexes, Sol pour le quotidien, moins cher.",
+     "detail": "Sortis le 17 novembre, les deux modèles sont disponibles dans ChatGPT Work, dans l'outil de code Codex et via l'API.\nAstra produit de meilleurs documents, slides et tableurs ; son prix API baisse de 20 % (8 $ / 40 $ par million de tokens).\nSol coûte 2 $ / 10 $ et arrive presque au niveau d'Astra en code, pour environ cinq fois moins cher.",
+     "apporte": "Des documents, présentations et tableurs plus propres, et des tâches complexes qui coûtent moins cher à faire tourner.",
+     "impacts": [
+      {
+       "secteur": "SaaS / apps IA",
+       "effet": "Le coût par tâche baisse : meilleures marges pour les outils construits sur l'API."
+      },
+      {
+       "secteur": "Freelances & agences",
+       "effet": "Slides, rapports et tableurs se font plus vite : la valeur se déplace vers le conseil et la stratégie."
+      },
+      {
+       "secteur": "Créateurs d'apps",
+       "effet": "Codex plus capable = prototyper une app seul devient encore plus accessible."
+      }
+     ],
+     "pourquoi": "Moins cher et plus capable : c'est le bon moment pour automatiser tes tâches répétitives.",
+     "source": "OpenAI / MarkTechPost",
+     "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
+    },
+    {
+     "titre": "ChatGPT Wallet : l'IA peut désormais payer à ta place",
+     "resume": "Les agents de ChatGPT aident à choisir un produit puis finalisent l'achat avec une carte enregistrée.",
+     "detail": "Lancé le 13 novembre, ChatGPT Wallet permet d'enregistrer une carte bancaire une seule fois ; l'agent paie ensuite avec un jeton sécurisé.\nPour l'instant, l'accès est limité à une partie des abonnés Pro aux États-Unis.",
+     "apporte": "L'achat complet délégué à une IA : recherche, comparaison et paiement.",
+     "impacts": [
+      {
+       "secteur": "E-commerce",
+       "effet": "Ton « client » peut être un agent IA : il lit tes données produit, pas ta mise en page."
+      },
+      {
+       "secteur": "Publicité",
+       "effet": "Un agent ne voit pas les pubs : la visibilité se gagne par la qualité des infos produit."
+      }
+     ],
+     "pourquoi": "Le parcours d'achat change : à anticiper avant que ça arrive en France.",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/"
+    },
+    {
+     "titre": "AWS re:Invent démarre : tout sur les agents IA",
+     "resume": "La grande conférence d'Amazon (30 nov – 4 déc) est centrée sur les agents qui travaillent en autonomie.",
+     "detail": "AWS a ouvert la semaine avec des Docs, Sheets et Slides dopés à l'IA dans AWS Quick, ainsi que des agents et connecteurs dédiés à sept secteurs.\nSam Altman (OpenAI) participera à la keynote du PDG d'AWS mardi.\nAmazon confirme aussi vouloir vendre ses puces IA Trainium à d'autres entreprises, face à Nvidia.",
+     "apporte": "Des briques prêtes à l'emploi pour créer et héberger des agents IA, et une alternative à Google et Microsoft pour la bureautique IA.",
+     "impacts": [
+      {
+       "secteur": "Startups tech",
+       "effet": "Lancer un produit basé sur des agents devient plus simple et plus sécurisé."
+      },
+      {
+       "secteur": "Outils bureautiques",
+       "effet": "Nouvelle concurrence pour Google Workspace et Microsoft 365."
+      }
+     ],
+     "pourquoi": "Les annonces de cette semaine vont fixer les outils standards de 2027.",
+     "source": "Tech Research Online / TechTimes",
+     "url": "https://techresearchonline.com/news/aws-reinvent-announcements/"
+    },
+    {
+     "titre": "Google lance la famille Gemini 4 et refond sa recherche",
+     "resume": "Trois modèles en novembre : Carbon pour les tâches lourdes, Neon au milieu, et Hydrogen qui fait tourner Google Search depuis le 12 novembre.",
+     "detail": "Gemini 4 Hydrogen alimente la recherche Google depuis le 12 novembre, sa plus grosse mise à jour selon les observateurs.\nGemini 4 Carbon vise les entreprises et les tâches complexes ; Gemini 4 Neon, sorti le 18 novembre, se place entre les deux.\nDans Workspace, Gemini peut maintenant utiliser des « skills » partageables, et Gemini dans Gmail est disponible pour tous.",
+     "apporte": "Des réponses IA plus poussées directement dans Google Search et dans les outils bureautiques de Google.",
+     "impacts": [
+      {
+       "secteur": "SEO & sites web",
+       "effet": "Les réponses IA de Google gardent plus d'internautes sur Google : il faut viser les citations dans ces réponses, pas seulement le clic."
+      },
+      {
+       "secteur": "Petites entreprises",
+       "effet": "Gmail, Docs et Sheets automatisent davantage de tâches sans abonnement supplémentaire à un autre outil."
+      }
+     ],
+     "pourquoi": "Google Search change de nature : important si tu comptes sur le référencement pour tes sites.",
+     "source": "Hello Growth / Google Workspace",
+     "url": "https://hellogrowth.ai/en/blog/google-ai-news-november-2026"
+    },
+    {
+     "titre": "Vidéo IA : Gemini Omni 1.2 arrive, Sora a disparu",
+     "resume": "Google sort une version qui génère des vidéos de 15 secondes plus cohérentes ; OpenAI a fermé Sora en 2026.",
+     "detail": "Gemini Omni 1.2 Flash, sorti le 5 novembre, est disponible dans Google Vids avec des clips jusqu'à 15 secondes, des personnages plus constants et des voix plus réalistes.\nOpenAI a fermé l'appli Sora le 26 avril puis son API le 24 septembre 2026.\nLes principaux outils du moment : Gemini Omni et Veo (Google), Kling, Seedance, Runway, Wan.",
+     "apporte": "Des vidéos plus longues et plus réalistes, avec des personnages qui restent cohérents d'un plan à l'autre.",
+     "impacts": [
+      {
+       "secteur": "Créateurs TikTok / Reels",
+       "effet": "Produire des scènes ou un personnage récurrent devient plus rapide et moins cher."
+      },
+      {
+       "secteur": "Publicité & e-commerce",
+       "effet": "Les vidéos produit et les pubs de type UGC peuvent être générées sans tournage."
+      }
+     ],
+     "pourquoi": "Directement utile pour tes vidéos et pour la série Oscar.",
+     "source": "Masai School / ManyMotions",
+     "url": "https://www.masaischool.com/blog/best-ai-video-generation-tools-2027/"
+    },
+    {
+     "titre": "Gemini Enterprise crée des mini-applis web sans coder",
+     "resume": "On décrit une appli ou un tableau de bord, et Canvas génère une page web interactive prête à partager.",
+     "detail": "Depuis le 18 novembre, Gemini Enterprise peut créer des applications web d'une seule page à partir d'une simple description.\nLe résultat est un fichier HTML autonome qu'on peut prévisualiser, modifier, exporter et partager.",
+     "apporte": "La création d'outils internes et de prototypes sans développeur.",
+     "impacts": [
+      {
+       "secteur": "Freelances web",
+       "effet": "Les petites demandes (formulaires, tableaux de bord) se font en quelques minutes : la valeur passe au conseil et au design."
+      },
+      {
+       "secteur": "Porteurs de projet",
+       "effet": "Tester une idée d'appli devient quasi gratuit."
+      }
+     ],
+     "pourquoi": "Prototyper une idée comme Pianote ou un outil client va beaucoup plus vite.",
+     "source": "Google Cloud",
+     "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes"
+    },
+    {
+     "titre": "Anthropic ralentit son prochain modèle et appelle à des règles",
+     "resume": "Dario Amodei repousse l'entraînement de la prochaine génération à janvier et renforce la sécurité.",
+     "detail": "Le pré-entraînement est décalé d'au moins six semaines et plus de 100 ingénieurs passent sur la sécurité et les garde-fous ; aucun incident n'en est la cause selon lui.\nIl propose une loi qui permettrait à l'État de tester les modèles les plus puissants et de bloquer leur sortie sans protections suffisantes.",
+     "apporte": "Pas de nouveau produit, mais un signal fort sur le rythme et l'encadrement de l'IA.",
+     "impacts": [
+      {
+       "secteur": "Apps construites sur Claude",
+       "effet": "Pas de nouvelle génération de modèle avant plusieurs mois : on optimise avec l'existant."
+      },
+      {
+       "secteur": "Tout le secteur IA",
+       "effet": "Une régulation américaine plus stricte devient possible."
+      }
+     ],
+     "pourquoi": "Rare qu'un leader de l'IA freine de lui-même, juste après son entrée en Bourse.",
+     "source": "Dev News Digest / TechCrunch",
+     "url": "https://dev.to/magnus_ferm/dev-news-digest-30-nov-2026-1800-80a"
+    },
+    {
+     "titre": "China Telecom sort un grand modèle entraîné sans Nvidia",
+     "resume": "Xing4.1 Preview, modèle ouvert de 285 milliards de paramètres, a été entraîné uniquement sur des puces Huawei.",
+     "detail": "Le modèle a été entraîné sur 8 192 puces Huawei Ascend et propose une fenêtre de contexte d'un million de tokens.\nIl est publié en open weight, donc réutilisable par d'autres.",
+     "apporte": "Un modèle ouvert puissant de plus, et la preuve que la Chine peut se passer des puces américaines.",
+     "impacts": [
+      {
+       "secteur": "Développeurs",
+       "effet": "Plus de modèles ouverts = plus d'options gratuites ou peu chères pour créer des outils."
+      }
+     ],
+     "pourquoi": "La course à l'IA n'est plus seulement américaine.",
+     "source": "Sam on AI",
+     "url": "https://samonai.substack.com/p/ai-brief-november-30-2026"
+    }
+   ]
+  },
+  {
+   "id": "ecommerce",
+   "nom": "E-commerce",
+   "groupe": "Business en ligne",
+   "portee": "Monde entier",
+   "articles": [
+    {
+     "titre": "Shopify : ChatGPT peut maintenant acheter sur ta boutique",
+     "resume": "Depuis le 23 novembre, l'« agentic checkout » permet à l'agent de ChatGPT de passer commande via le checkout Shopify.",
+     "detail": "Shopify a renommé son « direct checkout » en « agentic checkout » et l'a ouvert à ChatGPT.\nPour les boutiques éligibles vendant aux clients américains, l'option est activée par défaut ; les commandes arrivent dans l'admin comme des commandes normales.\nOn peut la désactiver dans les réglages « Agentic Storefronts ».",
+     "apporte": "Un nouveau canal de vente sans que le client visite ton site.",
+     "impacts": [
+      {
+       "secteur": "Boutiques Shopify",
+       "effet": "Vérifie le réglage et la qualité de ton catalogue : c'est lui que l'IA lit."
+      },
+      {
+       "secteur": "Dropshipping",
+       "effet": "La comparaison de prix se fait directement dans ChatGPT : marge et différenciation comptent encore plus."
+      }
+     ],
+     "pourquoi": "Si tu lances une boutique, pense « IA-compatible » dès le départ.",
+     "source": "ChatMaxima / Communauté Shopify",
+     "url": "https://chatmaxima.com/blog/shopify-agentic-checkout-chatgpt/"
+    },
+    {
+     "titre": "Shopify : 7,6 milliards $ de ventes le jour du Black Friday",
+     "resume": "Les marchands Shopify progressent de 21 % sur un an, et les ventes via agents IA sont multipliées par 3,3.",
+     "detail": "Le chiffre couvre les ventes mondiales, en ligne et en magasin, des marchands Shopify le 27 novembre.\nAu 3e trimestre, Shopify affichait déjà +32 % de chiffre d'affaires et 119 milliards de dollars de volume de ventes.",
+     "apporte": "La confirmation que les petites marques en ligne captent une part croissante des achats.",
+     "impacts": [
+      {
+       "secteur": "E-commerçants",
+       "effet": "La plateforme reste la plus dynamique pour lancer une marque."
+      }
+     ],
+     "pourquoi": "Le marché est porteur : la concurrence aussi, d'où l'intérêt de se démarquer.",
+     "source": "ChatMaxima / FinScans",
+     "url": "https://chatmaxima.com/blog/black-friday-cyber-monday-2026-shopify-ai-agents/"
+    },
+    {
+     "titre": "Cyber Monday : vers la 1re journée à plus de 15 milliards $",
+     "resume": "Adobe prévoit 15,1 milliards de dollars de ventes en ligne aux États-Unis aujourd'hui.",
+     "detail": "La prévision est en hausse de 6,2 % sur un an.\nSur toute la saison des fêtes (novembre-décembre), Adobe attend 275,1 milliards de dollars de ventes en ligne aux États-Unis.\nDans le monde, Salesforce a mesuré 82,7 milliards de dollars de ventes en ligne le jour du Black Friday (+5 %).",
+     "apporte": "Des repères pour caler tes promos et ta prochaine saison de fêtes.",
+     "impacts": [
+      {
+       "secteur": "E-commerce",
+       "effet": "Le pic de ventes se joue sur 5 jours : stocks, pubs et emails doivent être prêts dès début novembre."
+      }
+     ],
+     "pourquoi": "Bon benchmark pour préparer ton calendrier commercial 2027.",
+     "source": "QUE.com / Adobe",
+     "url": "https://que.com/cyber-monday-2026-a-record-15-billion-day-and-the-ai-agents-doing-the-shopping/"
+    },
+    {
+     "titre": "Shein, Temu, AliExpress : 5 € de frais par petit colis",
+     "resume": "Depuis le 1er novembre, 2 € de frais européens s'ajoutent aux 3 € de droits de douane sur les colis hors UE de moins de 150 €.",
+     "detail": "Les colis venant de l'extérieur de l'UE paient 3 € de droits depuis le 1er juillet, et 2 € de frais de traitement depuis le 1er novembre.\nLes 2 € sont dus par catégorie d'articles dans le même colis, pas par colis.\nEn France, les ventes de ces plateformes ont déjà baissé de 25 % en valeur en septembre.",
+     "apporte": "La fin des petits colis chinois quasi gratuits en Europe.",
+     "impacts": [
+      {
+       "secteur": "Dropshipping depuis la Chine",
+       "effet": "Chaque commande coûte au moins 5 € de plus : les produits à petit prix deviennent difficiles à rentabiliser."
+      },
+      {
+       "secteur": "Vendeurs européens",
+       "effet": "Des fournisseurs locaux deviennent plus compétitifs face aux plateformes chinoises."
+      }
+     ],
+     "pourquoi": "À intégrer dans tes calculs de marge si tu vends des produits physiques importés.",
+     "source": "Reporterre / franceinfo",
+     "url": "https://reporterre.net/Shein-Temu-AliExpress-une-nouvelle-taxe-de-2-euros-sur-les-petits-colis"
+    },
+    {
+     "titre": "Google ouvre l'achat direct dans son mode IA",
+     "resume": "Au Canada, on peut acheter sans quitter la recherche IA ou l'appli Gemini, chez des marques et marchands Shopify.",
+     "detail": "Depuis le 4 novembre, l'achat direct via le protocole de commerce de Google est déployé au Canada dans le mode IA de la recherche et dans l'appli Gemini.\nParmi les premiers marchands : lululemon, Shoppers Drug Mart, Simons et une sélection de boutiques Shopify.",
+     "apporte": "Google rejoint ChatGPT sur le terrain de l'achat directement dans l'IA.",
+     "impacts": [
+      {
+       "secteur": "E-commerce",
+       "effet": "Deux géants (OpenAI et Google) poussent l'achat sans passer par le site : être référencé dans leurs catalogues devient stratégique."
+      }
+     ],
+     "pourquoi": "Le mouvement arrivera en Europe : autant préparer ses fiches produits.",
+     "source": "AI Agents Info",
+     "url": "https://www.aiagentsinfo.com/reports/ai-shopping-agents-next-6-months"
+    },
+    {
+     "titre": "Amazon bloque les agents IA de ChatGPT",
+     "resume": "Les fiches Amazon sont peu présentes dans les réponses shopping de ChatGPT.",
+     "detail": "Amazon empêche les robots et agents de ChatGPT d'accéder à son site.\nRésultat : les recommandations d'achat de ChatGPT renvoient surtout vers d'autres marchands, notamment ceux sur Shopify.",
+     "apporte": "Une fenêtre de visibilité pour les boutiques indépendantes dans les IA.",
+     "impacts": [
+      {
+       "secteur": "Vendeurs Amazon",
+       "effet": "Peu visibles dans ChatGPT : avoir aussi sa propre boutique devient utile."
+      },
+      {
+       "secteur": "Boutiques indépendantes",
+       "effet": "Moins de concurrence d'Amazon dans les réponses des IA."
+      }
+     ],
+     "pourquoi": "Avoir son propre site garde tout son intérêt.",
+     "source": "Brandefyn",
+     "url": "https://www.brandefyn.com/blog/chatgpt-instant-checkout-retired"
+    },
+    {
+     "titre": "Grève mondiale chez Amazon",
+     "resume": "Des salariés se mobilisent dans plusieurs pays en pleine période des fêtes.",
+     "detail": "Des travailleurs d'Amazon participent à une grève coordonnée à l'échelle mondiale, au moment le plus chargé de l'année pour la logistique.",
+     "pourquoi": "Possibles retards de livraison pour les vendeurs qui passent par Amazon.",
+     "source": "Euronews",
+     "url": "https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-morning"
+    }
+   ]
+  },
+  {
+   "id": "saas",
+   "nom": "SaaS & outils",
+   "groupe": "Business en ligne",
+   "portee": "Monde entier",
+   "articles": [
+    {
+     "titre": "Sierra lève 1,75 milliard $ et facture « au résultat »",
+     "resume": "La startup d'agents de service client vaut 30 milliards de dollars et ne fait payer que les conversations résolues.",
+     "detail": "Fondée par Bret Taylor et Clay Bavor, Sierra double sa valorisation depuis mai et revendique plus de 400 millions de dollars de revenus annuels récurrents.\nSon modèle : le client paie quand l'agent IA règle le problème ; une conversation non résolue n'est en général pas facturée.",
+     "apporte": "Un nouveau modèle de prix : payer le résultat, plus le nombre d'utilisateurs.",
+     "impacts": [
+      {
+       "secteur": "SaaS",
+       "effet": "Le prix « par siège » recule face au prix « au résultat » ou « à l'usage »."
+      },
+      {
+       "secteur": "Service client",
+       "effet": "Les PME peuvent automatiser leur support sans payer si ça ne marche pas."
+      }
+     ],
+     "pourquoi": "Idée à reprendre pour tes propres offres : facturer le résultat rassure le client.",
+     "source": "The Boston Report",
+     "url": "https://thebostonreport.com/2026/11/30/ai-news-sierra-30-billion-valuation-ai-agents"
+    },
+    {
+     "titre": "Les SaaS changent leurs prix à cause de l'IA",
+     "resume": "Slack limite son IA sur les offres de base, d'autres facturent « par agent ».",
+     "detail": "Depuis le 11 novembre, Slackbot AI est plafonné à 15 messages par semaine et par utilisateur sur l'offre Business+ ; l'illimité passe à l'offre Enterprise+ à 45 $ par utilisateur et par mois.\nD'autres éditeurs lancent des abonnements par agent IA, de 199 à 499 $ par mois.\nUn observatoire a relevé 424 changements de prix sur une seule semaine, dont la moitié liés à l'IA.",
+     "apporte": "La fin de l'IA « offerte » dans les abonnements : elle devient un poste de coût séparé.",
+     "impacts": [
+      {
+       "secteur": "Utilisateurs de SaaS",
+       "effet": "Les factures d'outils vont grimper : surveille tes abonnements."
+      },
+      {
+       "secteur": "Créateurs de SaaS",
+       "effet": "Les crédits et la facturation à l'usage deviennent la norme pour les fonctions IA."
+      }
+     ],
+     "pourquoi": "Si tu crées une appli à abonnement, c'est le modèle de prix à étudier.",
+     "source": "SaaS Intelligence / SaasRise / PricingSaaS",
+     "url": "https://saasintelligence.substack.com/p/microsoft-sells-ai-agents-procurement"
+    },
+    {
+     "titre": "Les offres gratuites rétrécissent",
+     "resume": "Replit ferme son offre gratuite aux nouveaux inscrits, remplacée par un essai de 3 jours.",
+     "detail": "Depuis le 25 novembre, les nouveaux comptes Replit n'ont plus d'offre gratuite permanente.\nD'autres fournisseurs d'outils pour agents IA réduisent aussi leurs crédits gratuits de bienvenue.",
+     "apporte": "Un signal : les outils IA cherchent la rentabilité.",
+     "impacts": [
+      {
+       "secteur": "Étudiants & indépendants",
+       "effet": "Profite des offres gratuites et promos tant qu'elles existent."
+      }
+     ],
+     "pourquoi": "Teste maintenant les outils dont tu as besoin, avant que ça devienne payant.",
+     "source": "DEV Community",
+     "url": "https://dev.to/aisandboxhunt/ai-agent-sandbox-prices-changed-59-times-in-two-weeks-what-moved-in-november-2026-pik"
+    },
+    {
+     "titre": "Make.com ajoute des agents IA et passe aux crédits",
+     "resume": "L'outil d'automatisation no-code intègre des agents et une facturation par crédits.",
+     "detail": "Make.com, très utilisé pour automatiser des tâches sans coder, propose désormais des agents IA dans ses scénarios.\nLa facturation passe à un système de crédits.",
+     "apporte": "Des automatisations capables de prendre des décisions, sans coder.",
+     "impacts": [
+      {
+       "secteur": "Petits business",
+       "effet": "Automatiser emails, commandes et réseaux sociaux devient plus puissant."
+      }
+     ],
+     "pourquoi": "Utile pour automatiser ton e-com ou tes contenus TikTok.",
+     "source": "Mean CEO",
+     "url": "https://mean.ceo/tpost/ai-startup-tools-news-november-2026"
+    }
+   ]
+  },
+  {
+   "id": "social",
+   "nom": "Réseaux & créateurs",
+   "groupe": "Business en ligne",
+   "portee": "Monde entier",
+   "articles": [
+    {
+     "titre": "Instagram : fini le « lien en bio »",
+     "resume": "Les créateurs américains peuvent ajouter des liens affiliés Amazon directement dans leurs Reels et posts.",
+     "detail": "Annoncé le 16 novembre, l'outil permet jusqu'à 30 produits par Reel et 20 par post pour les créateurs du programme influenceurs d'Amazon.\nInstagram importe aussi les collections LTK et ShopMy en gardant l'attribution des commissions.",
+     "apporte": "Monétiser une vidéo sans faire sortir l'audience de l'app.",
+     "impacts": [
+      {
+       "secteur": "Créateurs",
+       "effet": "L'affiliation devient beaucoup plus simple sur Instagram."
+      },
+      {
+       "secteur": "Marques",
+       "effet": "Instagram se rapproche de TikTok Shop pour vendre via les créateurs."
+      }
+     ],
+     "pourquoi": "Pour l'instant aux États-Unis, mais à suivre pour monétiser tes contenus.",
+     "source": "Net Influencer / Inc.",
+     "url": "https://www.netinfluencer.com/instagram-amazon-affiliate-links-reels-feed-posts-ltk-shopmy/"
+    },
+    {
+     "titre": "TikTok Shop termine sa campagne Black Friday",
+     "resume": "La campagne a couru du 11 au 30 novembre ; Whatnot et Meta veulent lui prendre des parts.",
+     "detail": "En 2025, vendeurs et créateurs avaient organisé plus de 760 000 lives de vente pendant la campagne Black Friday de TikTok Shop.\nCette année, Whatnot et Meta poussent leurs propres outils de vente en direct pour concurrencer TikTok.",
+     "apporte": "Le live shopping s'installe comme un canal de vente majeur.",
+     "impacts": [
+      {
+       "secteur": "Vendeurs",
+       "effet": "Les lives de vente sont à tester pour écouler du stock rapidement."
+      }
+     ],
+     "pourquoi": "Le live peut booster un produit physique ou digital.",
+     "source": "Tubefilter",
+     "url": "https://www.tubefilter.com/2026/11/23/whatnot-and-meta-are-taking-aim-at-tiktok-shops-black-friday-crown/"
+    },
+    {
+     "titre": "YouTube supprime l'onglet Abonnements de sa barre",
+     "resume": "La refonte de l'appli déplace les abonnements en haut de l'accueil et met les Shorts encore plus en avant.",
+     "detail": "Depuis le 5 novembre, l'onglet Abonnements n'est plus dans la barre du bas sur Android et iPhone : il devient « Subs », en haut de l'accueil.\nLa refonte met davantage en avant les Shorts et a été très critiquée par les utilisateurs.\nYouTube teste aussi un seuil de paiement à 20 $ et laisse désormais 30 jours aux chaînes signalées pour corriger un problème avant suppression.",
+     "apporte": "Moins de place pour les abonnements, plus pour les recommandations et les Shorts.",
+     "impacts": [
+      {
+       "secteur": "Créateurs YouTube",
+       "effet": "Les abonnés voient moins tes vidéos par défaut : il faut miser sur les recommandations et les Shorts."
+      }
+     ],
+     "pourquoi": "Les Shorts deviennent la porte d'entrée de YouTube : bon pour du contenu court comme Oscar.",
+     "source": "9to5Google / TubeBuddy",
+     "url": "https://9to5google.com/2026/11/05/youtube-app-redesign-subscriptions-tab/"
+    },
+    {
+     "titre": "TikTok : les règles pour être payé",
+     "resume": "Il faut 10 000 abonnés, 100 000 vues sur 30 jours et des vidéos d'au moins une minute.",
+     "detail": "Le programme Creator Rewards exige d'avoir 18 ans, au moins 10 000 abonnés et 100 000 vues sur les 30 derniers jours, avec des vidéos d'une minute minimum.\nUne vidéo ne commence à rapporter qu'à partir de 1 000 vues qualifiées dans le fil « Pour toi » ; une vue de moins de 5 secondes ne compte pas.",
+     "apporte": "Des règles claires : TikTok rémunère le contenu original et long, pas les vidéos virales très courtes.",
+     "impacts": [
+      {
+       "secteur": "Créateurs",
+       "effet": "Format gagnant pour la monétisation : vidéos originales de plus d'une minute qui retiennent l'attention."
+      }
+     ],
+     "pourquoi": "À viser pour les épisodes d'Oscar : 1 minute minimum pour être payé.",
+     "source": "Lilach Bullock (d'après TikTok Support)",
+     "url": "https://www.lilachbullock.com/creator-monetization-thresholds-by-platform/"
+    },
+    {
+     "titre": "Instagram paie la vidéo longue, LinkedIn ajoute des stats créateurs",
+     "resume": "Instagram proposerait jusqu'à 500 000 $ à des créateurs de vidéos longues ; LinkedIn lance des statistiques dédiées.",
+     "detail": "Selon plusieurs médias, Instagram propose jusqu'à 500 000 $ à certains créateurs pour produire de la vidéo longue.\nLinkedIn ajoute des statistiques pour les créateurs, signe que la plateforme veut attirer plus de contenu.",
+     "apporte": "De nouvelles sources de revenus et de visibilité au-delà de TikTok.",
+     "impacts": [
+      {
+       "secteur": "Créateurs",
+       "effet": "Diversifier ses plateformes devient plus intéressant financièrement."
+      },
+      {
+       "secteur": "Entrepreneurs B2B",
+       "effet": "LinkedIn devient un vrai canal de contenu mesurable pour vendre ses services."
+      }
+     ],
+     "pourquoi": "LinkedIn peut servir à vendre tes sites à des entreprises comme West Car.",
+     "source": "Stellar Media",
+     "url": "https://www.stellarmediamarketing.com/post/stellar-weekly-digest-november-6-2026"
+    },
+    {
+     "titre": "TikTok Shop a désormais sa propre application",
+     "resume": "Une appli dédiée au shopping est lancée dans quatre pays d'Asie du Sud-Est.",
+     "detail": "L'appli, disponible à Singapour, en Malaisie, en Thaïlande et aux Philippines, regroupe recommandations, lives, vidéos achetables et suivi de commande.\nAucune date n'est annoncée pour les États-Unis ou l'Europe.",
+     "apporte": "TikTok sépare le shopping du divertissement.",
+     "impacts": [
+      {
+       "secteur": "E-commerce social",
+       "effet": "TikTok devient un vrai site marchand, pas juste un réseau."
+      }
+     ],
+     "pourquoi": "Signe que TikTok mise tout sur la vente : à suivre pour l'Europe.",
+     "source": "Stellar Media",
+     "url": "https://www.stellarmediamarketing.com/post/stellar-weekly-digest-november-6-2026"
+    },
+    {
+     "titre": "Facebook et TikTok se disputent les créateurs",
+     "resume": "Facebook ouvre un programme aux créateurs étudiants, TikTok courtise ceux de YouTube.",
+     "detail": "Facebook étend son programme Creator Fast Track aux créateurs étudiants.\nTikTok lance de nouvelles incitations pour attirer des créateurs venus de YouTube.",
+     "apporte": "Plus d'aides et de bonus pour les créateurs qui se lancent.",
+     "impacts": [
+      {
+       "secteur": "Créateurs débutants",
+       "effet": "Les plateformes paient pour attirer du contenu : bon timing pour démarrer."
+      }
+     ],
+     "pourquoi": "Pertinent pour un compte comme Oscar.",
+     "source": "Lindsey Gamble",
+     "url": "https://www.lindseygamble.com/blog/this-week-in-the-creator-economy-november-28-2026"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "nom": "Startups & levées",
+   "groupe": "Business en ligne",
+   "portee": "Monde entier",
+   "articles": [
+    {
+     "titre": "Rocket, rival de Lovable et Replit, ferme",
+     "resume": "La startup indienne de « vibe coding » s'arrête après l'annulation de sa levée.",
+     "detail": "Rocket se positionnait sur la création d'apps par IA.\nSes investisseurs ont annulé le tour de financement prévu, et l'entreprise ne pouvait pas continuer sans.",
+     "pourquoi": "Leçon : dépendre d'une levée sans revenus propres, c'est fragile.",
+     "source": "Sam on AI",
+     "url": "https://samonai.substack.com/p/ai-brief-november-30-2026"
+    },
+    {
+     "titre": "French Tech : 129 M€ levés en une semaine",
+     "resume": "10 opérations en semaine 46, après un mois d'octobre à 700 M€.",
+     "detail": "Les startups françaises ont réalisé 10 levées pour 129 millions d'euros en semaine 46.\nEn octobre, elles avaient levé 700 millions d'euros sur 36 opérations, avec la fintech Pigment en tête (223 M€).",
+     "pourquoi": "Le financement reste sélectif mais actif en France.",
+     "source": "Les Pépites Tech / JDN",
+     "url": "https://lespepitestech.com/blog/2026/11/15/129-millions-deuros-leves-par-les-startups-francaises-semaine-46-2026"
+    },
+    {
+     "titre": "Rappel : l'introduction en Bourse record d'Anthropic",
+     "resume": "Introduite à 83 $ le 19 novembre, l'action avait ouvert à 111,50 $.",
+     "detail": "Anthropic a levé environ 81,3 milliards de dollars, la plus grosse introduction en Bourse de l'histoire, devant SpaceX.\nL'action cote sur le Nasdaq sous le symbole ANT.",
+     "pourquoi": "Repère pour suivre la valorisation des géants de l'IA.",
+     "source": "Fox Business",
+     "url": "https://foxbusiness.com/markets/anthropic-begins-trading-nasdaq-record-breaking-ipo"
+    }
+   ]
+  },
+  {
+   "id": "bonsplans",
+   "nom": "Bons plans",
+   "groupe": "Business en ligne",
+   "portee": "Offres & opportunités",
+   "articles": [
+    {
+     "titre": "Concours Entrepreneuriat à Impact : jusqu'au 31 décembre",
+     "resume": "Ouvert aux étudiants-entrepreneurs, avec accompagnement et 3 prix à la clé.",
+     "detail": "Le concours de l'ESA (Angers), relayé par Pépite France, s'adresse aux projets qui allient rentabilité et impact positif.\nLe projet peut être au stade de l'idée, en développement ou déjà lancé. Sélection mi-février, finale et pitch le 25 mars 2027.",
+     "pourquoi": "Gratuit et accessible dès l'idée : un bon test pour un projet comme StoryWorth ou Pianote.",
+     "source": "Pépite France / Groupe ESA",
+     "url": "https://www.groupe-esa.com/concours-entrepreneuriat-a-impact/",
+     "expire": "31 déc."
+    },
+    {
+     "titre": "Canva Pro à −50 % pendant 3 mois",
+     "resume": "Offre limitée, sans code.",
+     "detail": "Canva n'a pas lancé de vraie promo Cyber Monday, mais une offre à −50 % sur 3 mois est en cours, présentée comme « temps limité » sans date de fin.",
+     "pourquoi": "Pratique pour tes visuels TikTok et tes produits digitaux.",
+     "source": "AI Funnel Insider",
+     "url": "https://aifunnelinsider.com/canva-black-friday/",
+     "expire": "durée limitée"
+    },
+    {
+     "titre": "Shopify : 3 jours gratuits puis 1 € par mois pendant 3 mois",
+     "resume": "Le moyen le moins cher de tester une boutique en ligne.",
+     "detail": "C'est l'offre de lancement habituelle : 3 jours d'essai, puis 3 mois à 1 € par mois.\nRepérée sur un comparatif européen : vérifie le prix exact sur le site français.",
+     "pourquoi": "Idéal pour tester un produit sans gros budget.",
+     "source": "Gründerfreunde",
+     "url": "https://gruenderfreunde.de/cyber-monday-angebote-gruender/",
+     "expire": "offre permanente"
+    },
+    {
+     "titre": "Pixpa : jusqu'à −55 % sur les sites sans code",
+     "resume": "Créateur de sites no-code en promo sur les formules annuelles.",
+     "detail": "Pixpa propose jusqu'à 55 % de réduction sur ses formules annuelles, du 27 novembre au 31 décembre.",
+     "pourquoi": "Utile pour une vitrine client ou un portfolio.",
+     "source": "CookieLawInfo",
+     "url": "https://www.cookielawinfo.com/black-friday-cyber-monday-deals/",
+     "expire": "31 déc."
+    },
+    {
+     "titre": "Freelance Stack : codes promo sur les outils startups",
+     "resume": "Réductions sur Notion, Stripe, AWS Activate, n8n, Airtable…",
+     "detail": "Freelance Stack regroupe des codes promo et crédits sur des logiciels utiles pour lancer un projet. Une partie des offres est gratuite.",
+     "pourquoi": "Réduire ses coûts d'outils dès le premier jour.",
+     "source": "Freelance Stack",
+     "url": "https://www.freelance-stack.io/",
+     "expire": "permanent"
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "nom": "Finance & crypto",
+   "groupe": "Marchés",
+   "portee": "Monde entier",
+   "articles": [
+    {
+     "titre": "Bitcoin : pire mois depuis juin 2022",
+     "resume": "Autour de 59 000 $, le bitcoin perd environ 23 % sur novembre.",
+     "detail": "Le bitcoin a ouvert novembre vers 78 500 $ et le termine autour de 59 000 $, à plus de 50 % sous son record d'octobre 2025 (126 080 $).\nLa baisse du mois a effacé plus de 350 milliards de dollars de valeur.",
+     "pourquoi": "Correction profonde : prudence avant d'investir.",
+     "source": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-trades-november-closes"
+    },
+    {
+     "titre": "Sorties record des ETF bitcoin",
+     "resume": "Environ 5,8 milliards de dollars sont sortis des ETF en novembre.",
+     "detail": "Les ETF bitcoin au comptant ont subi des retraits record sur le mois.\nLes marchés attendent maintenant la réunion de décembre de la Fed.",
+     "pourquoi": "Quand les gros investisseurs sortent, le prix baisse.",
+     "source": "FXStreet",
+     "url": "https://fxstreet.com/cryptocurrencies/news/bitcoin-crashes-25-gold-posts-third-monthly-loss-as-markets-brace-for-december-fed-showdown-202611301948"
+    },
+    {
+     "titre": "Rebond de la tech : Anthropic repasse 100 $",
+     "resume": "Tesla gagne 4,2 %, Nvidia recule avant son audition au Congrès.",
+     "detail": "Lundi, les valeurs tech ont rebondi à Wall Street ; le bitcoin, lui, n'a pas suivi.\nNvidia recule avant le passage de son patron Jensen Huang devant le Congrès cette semaine.",
+     "pourquoi": "Actions tech et crypto ne bougent plus ensemble en ce moment.",
+     "source": "FinScans",
+     "url": "https://finscans.com/news/2026/11/30/bitcoin-slips-to-58366-as-anthropic-reclaims-100-in-tech"
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "nom": "Politique",
+   "groupe": "Actualité",
+   "portee": "France uniquement",
+   "articles": [
+    {
+     "titre": "Sarkozy condamné en appel à cinq ans de prison ferme",
+     "resume": "La cour d'appel de Paris le condamne dans l'affaire du financement libyen de sa campagne de 2007.",
+     "detail": "L'ancien président est condamné à cinq ans de prison ferme et a annoncé se pourvoir en cassation.\nToute la journée, les débats ont porté sur son éventuel retour en prison et les conséquences pour la droite avant 2027.",
+     "pourquoi": "Une condamnation en appel d'un ex-président est rarissime et pèse sur la campagne de 2027.",
+     "source": "LCP / Public Sénat",
+     "url": "https://lcp.fr/actualites"
+    },
+    {
+     "titre": "Budget 2027 : le Sénat allège l'effort des collectivités",
+     "resume": "Contribution ramenée à 2,4 milliards d'euros, contre 5,5 milliards prévus.",
+     "detail": "Rejeté à l'unanimité par les députés le 4 novembre, le budget est au Sénat depuis le 20 novembre ; vote sur l'ensemble le 9 décembre.\nLe gouvernement se dit ouvert au compromis, avec deux lignes rouges : un déficit à 5 % et la stabilité fiscale.",
+     "pourquoi": "La stabilité fiscale annoncée compte pour qui lance une activité.",
+     "source": "Public Sénat / NosParlementaires",
+     "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
+    },
+    {
+     "titre": "Présidentielle : Attal, Philippe, Retailleau et Lisnard chez Larcher",
+     "resume": "Les prétendants de la droite et du centre se retrouvent lundi soir.",
+     "detail": "Gabriel Attal, Édouard Philippe, Bruno Retailleau et David Lisnard se réunissent autour du président du Sénat, alors que plusieurs candidatures se concurrencent dans le même camp.",
+     "pourquoi": "Trop de candidats dans un camp peut l'empêcher d'atteindre le second tour.",
+     "source": "LCP",
+     "url": "https://lcp.fr/actualites"
+    },
+    {
+     "titre": "Olivier Faure demande à Hollande de clarifier sa candidature",
+     "resume": "Le patron du PS dénonce la « confusion » entretenue par l'ex-président.",
+     "detail": "François Hollande multiplie les déplacements sans dire s'il sera candidat.\nOlivier Faure défendra par ailleurs un impôt minimum sur les patrimoines de plus de 100 millions d'euros.",
+     "pourquoi": "La gauche cherche encore son candidat pour 2027.",
+     "source": "franceinfo / PolitiqueMatin",
+     "url": "https://www.franceinfo.fr/politique/"
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "nom": "Monde",
+   "groupe": "Actualité",
+   "portee": "Monde entier",
+   "articles": [
+    {
+     "titre": "Espagne : Sánchez battu, la droite et Vox majoritaires",
+     "resume": "Le bloc PP + Vox dépasse les 175 sièges ; Feijóo devrait devenir Premier ministre.",
+     "detail": "Aux législatives de dimanche, le Parti populaire d'Alberto Núñez Feijóo et Vox dépassent ensemble la majorité absolue.\nLa participation grimpe à 68 %, 15 points de plus qu'en 2023.",
+     "pourquoi": "Un des derniers grands gouvernements de gauche en Europe tombe.",
+     "source": "Havana Times / Euronews",
+     "url": "https://havanatimes.org/news/international-news-briefs-for-monday-november-30-2026/"
+    },
+    {
+     "titre": "Kim Jong Un en visite d'État en Chine",
+     "resume": "Le dirigeant nord-coréen se rend à Pékin à l'invitation de Xi Jinping.",
+     "detail": "Les agences officielles des deux pays ont annoncé la visite lundi matin.",
+     "pourquoi": "Rapprochement Chine–Corée du Nord face aux États-Unis.",
+     "source": "SBS News",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008869915"
+    },
+    {
+     "titre": "Gaza : feu vert israélien à une force internationale",
+     "resume": "Une première phase d'entrée de forces étrangères chargées de désarmer le Hamas est approuvée.",
+     "detail": "Le Hamas réclame de son côté un « véritable » cessez-le-feu et un comité palestinien pour gérer le territoire.",
+     "pourquoi": "Première étape concrète du plan de stabilisation.",
+     "source": "Morning Star / AP",
+     "url": "https://morningstaronline.co.uk/article/world-brief-70"
+    },
+    {
+     "titre": "Ormuz : Washington dit avoir détruit un drone iranien poseur de mines",
+     "resume": "Nouvelle tension dans le détroit ; le rial iranien au plus bas.",
+     "detail": "Les États-Unis affirment avoir neutralisé un drone naval iranien qui tentait de poser des mines dans le détroit d'Ormuz.",
+     "pourquoi": "Passage clé du pétrole mondial : impact direct sur les prix.",
+     "source": "10 Things Global News",
+     "url": "https://www.10things.news/p/10-things-global-news-30th-november"
+    },
+    {
+     "titre": "Duterte plaide non coupable devant la CPI",
+     "resume": "L'ex-président philippin est jugé pour crimes contre l'humanité.",
+     "detail": "Les accusations portent sur les campagnes meurtrières antidrogue menées sous sa présidence.",
+     "pourquoi": "Procès historique pour un ancien chef d'État asiatique.",
+     "source": "Morning Star",
+     "url": "https://morningstaronline.co.uk/article/world-brief-70"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Mardi",
+   "quoi": "Keynote du PDG d'AWS à re:Invent, avec Sam Altman (OpenAI)"
+  },
+  {
+   "quand": "Mercredi",
+   "quoi": "Ministres des Affaires étrangères de l'OTAN réunis à Bruxelles"
+  },
+  {
+   "quand": "Jeudi",
+   "quoi": "Jensen Huang (Nvidia) devant le Sénat américain"
+  },
+  {
+   "quand": "Vendredi",
+   "quoi": "Rapport sur l'emploi américain : décisif pour la Fed"
+  },
+  {
+   "quand": "9 décembre",
+   "quoi": "Vote du Sénat sur l'ensemble du budget 2027"
+  }
+ ]
+}
